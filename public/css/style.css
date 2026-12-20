@@ -1,0 +1,63 @@
+:root{--bg:#ffffff;
+    --ink:#2e4575;
+    --accent:#2a6fdb;
+    --panel:#fff;
+    --line:#c5d0de;
+    --bad:#c62828;
+    --warn:#f0a202;
+    --ok:#2e7d5b}
+
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+
+body { 
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font:16px/1.5 system-ui,sans-serif
+}
+
+header { 
+    background:var(--ink);
+    color:#ffffff;
+    padding:1.5rem 2rem
+}
+
+h1 { margin:0;font-size:2.2rem }
+header p{margin:0;opacity:.75}
+#ringkasan{margin-top:.8rem;font-size:1.15rem;font-weight:600}
+main{display:grid;grid-template-columns:minmax(280px,380px) 1fr;gap:1.5rem;padding:1.5rem 2rem;max-width:1100px;margin:auto}
+@media(max-width:760px){main{grid-template-columns:1fr;padding:1rem}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1.25rem}
+h2{margin-top:0;font-size:1.2rem}
+label{display:block;margin-top:.8rem;font-weight:600;font-size:.9rem}
+label.radio{display:inline-block;font-weight:400;margin-right:.8rem}
+input[type=text],input[type=email],input[type=password],input[type=number],input[type=date],input[type=search],select,textarea{width:100%;padding:.5rem;border:1px solid var(--line);border-radius:4px;font:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+fieldset{border:1px solid var(--line);border-radius:4px;margin:.8rem 0 0}
+.error{color:var(--bad);display:block;min-height:1em}
+button{font:inherit;padding:.5rem 1rem;border:0;border-radius:4px;background:var(--ink);color:#fff;cursor:pointer}
+button:disabled{opacity:.5;cursor:wait}
+button.edit{background:var(--accent)}button.hapus{background:var(--bad)}button.bayar{background:var(--ok)}
+.actions{margin-top:1rem;display:flex;gap:.5rem}
+#status-msg{min-height:1.4em;font-weight:600}#status-msg.err{color:var(--bad)}
+#daftar{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.8rem}
+.item{display:grid;grid-template-columns:84px 1fr;gap:.9rem;border:1px solid var(--line);border-radius:8px;padding:.8rem}
+.badge{align-self:start;text-align:center;border-radius:6px;padding:.5rem .2rem;font-weight:700;background:var(--accent);color:#fff;line-height:1.2}
+.badge.dekat{background:var(--warn);color:var(--ink)}.badge.telat{background:var(--bad)}.badge.dijeda{background:#8a97a8}
+.item h3{margin:0}.item p{margin:.2rem 0;font-size:.9rem}
+.item .btns{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem}.item button{padding:.25rem .7rem;font-size:.85rem}
+.kosong{color:#53657d;font-style:italic}
+.tgl{display:grid;grid-template-columns:1fr 1.7fr 1.2fr;gap:.5rem}.tgl label{margin-top:0}
+.head-row{display:flex;justify-content:space-between;align-items:center;gap:.5rem}.head-row h2{margin:0}
+#cek{border:1px solid var(--line);border-radius:8px;padding:1rem;margin-top:1rem}#cek ul{list-style:none;padding:0;margin:.5rem 0}#cek p{margin:.1rem 0}
+#cari{margin-top:1rem}
+.cek-item label{display:flex;gap:.6rem;align-items:center;margin:0;font-weight:400;padding:.4rem 0;border-bottom:1px solid var(--line)}
+.cek-item .nominal{margin-left:auto;font-weight:600}.cek-item.lunas span{text-decoration:line-through;opacity:.6}
+.kurang{font-weight:700;color:var(--bad)}.badge.lunas{background:var(--ok)}
+
+.auth{max-width:420px;margin:1.5rem auto}
+#auth-status{min-height:1.4em;font-weight:600}#auth-status.err{color:var(--bad)}
+#user-bar{margin-top:.8rem;display:flex;gap:.8rem;align-items:center}
+#user-bar button{padding:.25rem .8rem;background:#fff;color:var(--ink)}
+.thumb{display:block;max-width:100%;max-height:140px;border-radius:6px;margin:.4rem 0;object-fit:cover}

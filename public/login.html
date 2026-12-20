@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masuk – Tagihin</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><h1>Tagihin</h1><p>Pelacak langganan dan tagihan bulanan</p></header>
+<section class="panel auth">
+<h2>Masuk atau daftar</h2>
+<form id="auth-form" novalidate>
+<label for="auth-nama">Nama (opsional, untuk daftar)</label>
+<input type="text" id="auth-nama" autocomplete="name">
+<label for="auth-email">Email</label>
+<input type="email" id="auth-email" autocomplete="email"><small class="error" data-for="email"></small>
+<label for="auth-password">Password</label>
+<input type="password" id="auth-password" autocomplete="current-password"><small class="error" data-for="password"></small>
+<div class="actions"><button type="submit" id="btn-login">Masuk</button><button type="button" id="btn-register" class="edit">Daftar</button></div>
+<p id="auth-status" role="status"></p>
+</form></section>
+<script type="module" src="src/login.js"></script>
+</body></html>
